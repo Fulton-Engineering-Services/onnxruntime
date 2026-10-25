@@ -1,0 +1,11 @@
+[[refs]]
+type = "self"
+repo = "onnxruntime-cuda13-aarch64-gb10"
+ref = "main"
+description = "This project's own codekeeper index."
+
+[[refs]]
+type = "upstream"
+repo = "onnxruntime-upstream"
+ref = "main"
+description = "Upstream onnxruntime; forked into the FES onnxruntime-stale-fork."
